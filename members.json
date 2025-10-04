@@ -1,0 +1,28 @@
+[
+    {
+        "name": "Lucy Kung'u",
+        "id": 72,
+        "borrowed_books": [
+            {
+                "isbn": 7683256,
+                "title": "Honey & Spice",
+                "author": "Bobu Babalola"
+            }
+        ]
+    },
+    {
+        "name": "Mercy Njeri",
+        "id": 67,
+        "borrowed_books": []
+    },
+    {
+        "name": "Beth Ndung'u",
+        "id": 23,
+        "borrowed_books": []
+    },
+    {
+        "name": "Hope Wafula",
+        "id": 92,
+        "borrowed_books": []
+    }
+]
